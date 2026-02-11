@@ -1,0 +1,8 @@
+---
+- name: Deploy Confluent Platform to on-prem DEV
+  hosts: all
+  become: true
+  any_errors_fatal: true
+
+  roles:
+    - role: confluent.platform.all
